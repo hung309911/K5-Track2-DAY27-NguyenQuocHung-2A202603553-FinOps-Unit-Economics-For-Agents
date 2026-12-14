@@ -1,11 +1,32 @@
 # Ngày 27 · FinOps: Unit economics cho AI agent
 
-AI20K in Action - VinUniversity
+**Nguyễn Quốc Hưng · 2A202603553 · AI20K in Action · VinUniversity**
+
+[Bài làm và câu trả lời](exercises/ANSWERS.md) · [Mã nguồn 7 bài](exercises/) · [Kết quả kiểm thử](exercises/pytest_results.txt)
+
+Đã vượt qua **55/55 kiểm thử**. Trong bốn phương án cắt chi phí, chỉ cascade Haiku → Sonnet ở ngưỡng 0,6 đạt cả năm điều kiện của bài 7.
+
+| Kết quả Lab 27 | Tệp |
+|---|---|
+| Chi phí trên mỗi ticket được giải quyết | [Cost ledger](exercises/cost_ledger.txt) |
+| Phân bổ chi phí theo tenant và tính năng | [Showback](exercises/showback.md) |
+| Ngưỡng định tuyến | [Pareto CSV](exercises/pareto.csv) · [Biểu đồ](exercises/pareto.png) |
+| Kiểm tra bốn phương án cắt chi phí | [Script](exercises/ex07_cut_gate/gate.py) · [Kết quả và mã thoát](exercises/gate_results.txt) |
+
+Chạy lại kiểm thử từ thư mục gốc với Python 3.10 trở lên.
+
+```bash
+python -m pip install -r exercises/requirements.txt
+cd exercises
+python -m pytest -q
+```
+
+## [Đề bài gốc của VinUni-AI20k](https://github.com/VinUni-AI20k/K5-Day27-FinOps-Unit-Economics-For-Agents)
 
 Repo này gồm hai phần:
 
 - **Code mẫu** ở thư mục gốc: ba script minh hoạ các kỹ thuật trong bài giảng.
-- **Bài tập** trong `exercises/`: bảy bài có chỗ `TODO` cần điền, kèm test tự chấm.
+- **Bài tập** trong `exercises/` gồm bảy bài đã hoàn thành, kèm bộ kiểm thử gốc.
 
 ## Cấu trúc
 
